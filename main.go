@@ -15,7 +15,7 @@ import (
 )
 
 const (
-	geminiModel = "gemini-2.5-flash"
+	geminiModel = "gemini-3.1-flash-lite"
 	sorryMsg    = "сорян разраб гей нищий и лимит закончился"
 	greetMsg    = "бот на коленке сделан"
 )
